@@ -1,0 +1,14 @@
+{
+  "name": "tracking-url-builder",
+  "version": "1.0.0",
+  "description": "Generate tracking URLs for common carriers, falling back to 17track.net for unknown carriers.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["ship", "shipment", "package", "tracking", "url", "link", "carrier", "17track"],
+  "license": "GPL-3.0",
+  "files": ["index.js", "README.md", "LICENSE"]
+}
